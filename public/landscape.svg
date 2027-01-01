@@ -1,0 +1,27 @@
+<svg viewBox="0 0 900 980" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9bbeb9"/><stop offset=".36" stop-color="#f8e8c8"/><stop offset=".69" stop-color="#fab97b"/></linearGradient>
+  <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#efe0b8"/><stop offset=".48" stop-color="#7fa7a1"/><stop offset="1" stop-color="#224d48"/></linearGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  <path id="pine" d="M0 0L-9 42l4-2-12 31 6-3-11 24 8-4-14 32 10-6-15 33 14-6-20 33 31-6 4 23 6 1 1-26 36 8-22-34 16 8-18-37 12 7-17-34 11 7L8 63l7 6-12-32 5 4z"/>
+  <g id="cluster"><use href="#pine" transform="translate(0 21) scale(.57)"/><use href="#pine" transform="translate(21 11) scale(.7)"/><use href="#pine" transform="translate(48 36) scale(.5)"/><use href="#pine" transform="translate(58 5) scale(.65)"/><use href="#pine" transform="translate(73 16) scale(.6)"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H900V980H0z"/>
+<circle cx="578" cy="337" r="111" fill="#ec8355"/>
+<g fill="#fff4d8" opacity=".7"><path d="M0 227q105-4 180-24t135 3l109 14L0 238zM403 332l222-12 70 11 137 8zM510 288l191-12 109-22 90 2v39z"/></g>
+<g fill="none" stroke="#344c44" stroke-width="4" stroke-linecap="round"><path d="M246 281q12-1 19 7 6-12 19-13M309 258q10 0 14 6 4-9 13-11M338 304q8-1 13 5 4-7 12-8"/></g>
+<path fill="#c8b399" d="M0 470L143 360l100 67 166-64 151 87 75-36 93 47 172-99v231H0z"/>
+<path fill="#88a39b" d="M0 454l155-56 115 76 88-24 92 37 122-48 70 8 148-63 110 27v174H0z"/>
+<path fill="#537f77" d="M0 402l112 72 90 8 75 37 176-12 164 23 172-73 111-24v163H0z"/>
+<path fill="#305e59" d="M0 441q125 7 233 77t209 48q77-18 136-10t137-22l185-86v150H0z"/>
+<path fill="url(#lake)" d="M0 578H900V980H0z"/>
+<path fill="#ffe3ad" d="M542 579h77l-6 9 35 3-102 7 56 4-88 9 83 1-14 6-85 3 109 9-80 6 115 4-49 6-10 10 22 4-94 6 88 2 19 8-120 2 99 11-11 6-83 3 65 4-3 7-90 4 95 8-60 6 114 3-64-17 59-5-49-10 31-10-33-13 29-8-47-8 59-6-62-10 45-5-43-10 29-8-36-11 42-14-33-7z" opacity=".83"/>
+<g fill="#204b45"><path d="M0 503l211 62 171 18-382 28zM900 471L751 552l-141 28 290 16z"/>
+<use href="#cluster" transform="translate(0 388)"/><use href="#cluster" transform="translate(79 451) scale(.7)"/><use href="#cluster" transform="translate(128 487) scale(.5)"/><use href="#cluster" transform="translate(169 522) scale(.36)"/><use href="#cluster" transform="translate(200 535) scale(.3)"/><use href="#cluster" transform="translate(225 545) scale(.25)"/><use href="#cluster" transform="translate(245 554) scale(.19)"/><use href="#cluster" transform="translate(258 554) scale(.19)"/><use href="#cluster" transform="translate(760 468) scale(.61)"/><use href="#cluster" transform="translate(725 515) scale(.38)"/><use href="#cluster" transform="translate(696 537) scale(.26)"/><use href="#cluster" transform="translate(678 552) scale(.2)"/><use href="#cluster" transform="translate(811 408) scale(.84)"/><use href="#cluster" transform="translate(877 335) scale(1.2)"/></g>
+<g stroke="#f3e2bf" stroke-width="3" opacity=".56"><path d="M206 599h184m-118 15h43m78 17h96m231-26h45m-78 41h140m-499 91h104m162 16h109m-234 24h81m205-56h22M98 668h101m98-16h79"/></g>
+<g transform="translate(424 671)"><path fill="#163c36" d="M-54-3q56 9 104-4L36 7l-66 2zM-23-5q-3-23 9-23t10 26z"/><circle cx="-14" cy="-32" r="7" fill="#163c36"/><path stroke="#183d35" stroke-width="4" d="M-16-19l51 37M-63 13h85"/></g>
+<g fill="#133a34"><path d="M0 655Q168 683 253 832T686 849L900 704v277H0z"/>
+<use href="#pine" transform="translate(76 277) scale(2.77)"/><use href="#pine" transform="translate(172 481) scale(1.75)"/><use href="#pine" transform="translate(245 647) scale(1.15)"/><use href="#cluster" transform="translate(295 733) scale(1.04)"/><use href="#cluster" transform="translate(628 744) scale(1.15)"/><use href="#pine" transform="translate(783 536) scale(1.65)"/><use href="#pine" transform="translate(871 428) scale(2.26)"/></g>
+<path fill="#0c302e" d="M0 764Q127 748 270 853T732 809l168-28v199H0z"/>
+<rect width="100%" height="100%" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+</svg>

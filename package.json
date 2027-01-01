@@ -1,0 +1,35 @@
+{
+  "name": "stillday",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "dev": "node server/app.js --dev",
+    "build": "vite build",
+    "start": "node server/app.js",
+    "setup": "node server/setup.js",
+    "accounts": "node server/setup.js --accounts",
+    "test": "node --test tests/*.test.js",
+    "neon": "node server/neon.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/dm-sans": "^6.0.2",
+    "@fontsource/newsreader": "^6.0.3",
+    "@inquirer/prompts": "^7.10.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.3.1",
+    "lucide-react": "^0.511.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.34.5",
+    "vite": "^7.3.8"
+  }
+}
